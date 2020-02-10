@@ -1,6 +1,6 @@
 # Лабораторные работы
 
-0. [Алгоритмы на массивах](https://github.com/yordwynn/algorithms-spring-2020/wiki/Simple-algorithms) (до 17.02.2020)
+0. [Алгоритмы на массивах](https://github.com/yordwynn/algorithms-spring-2020/wiki/Simple-algorithms) (3 балла, до 24.02.2020)
 1. Асимптотическая сложность
 2. Методы построения алгоритмов
 3. Списки
